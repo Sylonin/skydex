@@ -1,0 +1,74 @@
+== D: per-transit means, five-parameter fit, orbit search
+5101513745613560448: 87 transits, 2015.03 to 2020.05; median error 0.058 mas
+  five parameters: parallax 4.478 mas, motion (12.393, -8.303) mas/yr, rms 0.375 mas, chi2 3847 for 82
+  jitter 0.380 mas: chi2 five parameters 81.5, with acceleration 79.1
+  orbit search (40 to 1500 d): best period 547 d with chi2 10.9 for 78
+  best period more than 10% away: 494 d with chi2 28.2
+  refined: P 546.0 d, e 0.95, chi2 10.5
+  rms after the orbit 0.135 mas; Thiele-Innes (B, G, A, F) = 0.98, -0.78, -0.11, -0.83
+
+== A (control): per-transit means, five-parameter fit
+5101513745613343232: 89 transits, 2015.03 to 2020.05; median error 0.036 mas
+  five parameters: parallax 4.528 mas, motion (10.327, -8.855) mas/yr, rms 0.054 mas, chi2 188 for 84
+
+== D: shifts at each periastron
+transits with 3+ CCDs: 89  used by the script: 87  rms of those: 0.394
+periastron 2014.088:
+periastron 2015.592:
+   2015.521  scan 187.0  residual -0.01 +- 0.07 mas  CCDs used 9 of 10
+   2015.521  scan 186.9  residual -0.12 +- 0.35 mas  CCDs used 9 of 10
+   2015.590  scan 116.2  residual +1.70 +- 0.06 mas  CCDs used 2 of 10
+   2015.674  scan 220.3  residual -0.22 +- 0.09 mas  CCDs used 9 of 10
+   2015.674  scan 220.5  residual -0.11 +- 0.07 mas  CCDs used 9 of 10
+periastron 2017.097:
+   2017.027  scan 285.5  residual -1.11 +- 0.05 mas  CCDs used 9 of 10
+   2017.109  scan  31.3  residual +0.65 +- 0.04 mas  CCDs used 9 of 10
+   2017.170  scan 321.7  residual -1.06 +- 0.13 mas  CCDs used 9 of 10
+   2017.170  scan 321.6  residual -0.73 +- 0.14 mas  CCDs used 9 of 10
+periastron 2018.601:
+   2018.511  scan 103.6  residual +1.18 +- 0.15 mas  CCDs used 8 of 10
+   2018.511  scan 103.4  residual +1.02 +- 0.05 mas  CCDs used 9 of 10
+   2018.612  scan 210.6  residual -0.39 +- 0.06 mas  CCDs used 8 of 9
+   2018.719  scan 160.5  residual +0.80 +- 0.52 mas  CCDs used 8 of 9
+   2018.720  scan 160.7  residual +0.34 +- 0.08 mas  CCDs used 8 of 9
+periastron 2020.105:
+   2019.995  scan 356.4  residual +0.23 +- 0.14 mas  CCDs used 9 of 10
+   2020.050  scan 289.4  residual -1.10 +- 0.05 mas  CCDs used 9 of 10
+away from periastron: 72 transits, residuals -1.05 to 0.47, rms 0.276
+   scan 116.2 at 2015.590 (+1.70): 4 other transits within 12 deg, residuals -0.39 to -0.13
+   scan 285.5 at 2017.027 (-1.11): 18 other transits within 12 deg, residuals 0.06 to 0.47
+   scan 321.7 at 2017.170 (-1.06): 8 other transits within 12 deg, residuals -1.05 to 0.36
+   scan 103.6 at 2018.511 (+1.18): 8 other transits within 12 deg, residuals -0.25 to 0.25
+   scan 103.4 at 2018.511 (+1.02): 8 other transits within 12 deg, residuals -0.25 to 0.25
+   scan 160.5 at 2018.719 (+0.80): 2 other transits within 12 deg, residuals -0.43 to -0.12
+   scan 289.4 at 2020.050 (-1.10): 18 other transits within 12 deg, residuals 0.06 to 0.47
+--- five parameters fitted to the transits more than 60 d from a periastron
+far: 67 transits, rms 0.237, range -1.18 to 0.40
+   2015.521  scan 187.0  -0.00 +- 0.07  used 9/10  days from periastron -26
+   2015.521  scan 186.9  -0.12 +- 0.35  used 9/10  days from periastron -26
+   2015.590  scan 116.2  +1.66 +- 0.06  used 2/10  days from periastron -1
+   2015.674  scan 220.3  -0.22 +- 0.09  used 9/10  days from periastron +30
+   2015.674  scan 220.5  -0.11 +- 0.07  used 9/10  days from periastron +30
+   2017.027  scan 285.5  -1.27 +- 0.05  used 9/10  days from periastron -26
+   2017.109  scan  31.3  +0.78 +- 0.04  used 9/10  days from periastron +4
+   2017.170  scan 321.7  -1.18 +- 0.13  used 9/10  days from periastron +27
+   2017.170  scan 321.6  -0.84 +- 0.14  used 9/10  days from periastron +27
+   2018.511  scan 103.6  +1.42 +- 0.15  used 8/10  days from periastron -33
+   2018.511  scan 103.4  +1.26 +- 0.05  used 9/10  days from periastron -33
+   2018.612  scan 210.6  -0.50 +- 0.06  used 8/9  days from periastron +4
+   2018.719  scan 160.5  +0.87 +- 0.52  used 8/9  days from periastron +43
+   2018.720  scan 160.7  +0.41 +- 0.08  used 8/9  days from periastron +43
+   2018.761  scan 221.6  -0.30 +- 0.04  used 9/10  days from periastron +58
+   2018.761  scan 222.3  -0.20 +- 0.07  used 9/10  days from periastron +59
+   2018.761  scan 222.6  -0.43 +- 0.05  used 8/9  days from periastron +59
+   2018.762  scan 223.3  -0.13 +- 0.06  used 9/10  days from periastron +59
+   2018.762  scan 223.6  -0.42 +- 0.11  used 9/10  days from periastron +59
+   2019.995  scan 356.4  +0.23 +- 0.14  used 9/10  days from periastron -40
+   2020.050  scan 289.4  -1.53 +- 0.05  used 9/10  days from periastron -20
+far transits beyond 0.5 mas:
+   2017.938  scan 319.1  -1.18 +- 0.65  days from periastron -242
+   2019.696  scan 223.1  -0.57 +- 0.06  days from periastron -149
+   passage 2015.6: 1 transit(s) beyond 0.5 mas, shift along scan only
+   passage 2017.1: 4 transits, shift east +1.44 north -0.06 mas, size 1.44
+   passage 2018.6: 4 transits, shift east +1.35 north -0.33 mas, size 1.38
+   passage 2020.1: 1 transit(s) beyond 0.5 mas, shift along scan only

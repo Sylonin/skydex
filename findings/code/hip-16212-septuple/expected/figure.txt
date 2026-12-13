@@ -1,0 +1,15 @@
+A: 24 velocities; P 3.18284 ± 0.00004 d, e 0.002, K 73.13 ± 0.62, gamma 18.51 ± 0.50 km/s, chi2 45.5 for 18
+   RAVE DR6, 2004-01-10: observed +94.73, orbit +91.56, O-C +3.17 km/s, -1319 cycles from the first Gaia epoch
+   RAVE DR6, 2005-10-12: observed -50.45, orbit -53.02, O-C +2.57 km/s, -1118 cycles from the first Gaia epoch
+   TRES, 2019-02-02: observed -55.77, orbit -53.92, O-C -1.85 km/s, +409 cycles from the first Gaia epoch
+D: 89 transit means, 67 more than 60 d from a periastron (rms 0.19 mas), all with 3 or more used CCDs rms 0.41; A: 89 (rms 0.05 mas)
+   D near periastron: rms of the residuals 0.85 mas, after the DR4 orbit 0.13 mas
+   2015.590: observed +1.73 ± 0.06, DR4 orbit +1.77 mas, CCDs used by DR4 2
+   2017.027: observed -1.28 ± 0.05, DR4 orbit -1.41 mas, CCDs used by DR4 9
+   2017.109: observed +0.74 ± 0.04, DR4 orbit +0.57 mas, CCDs used by DR4 9
+   2017.170: observed -1.16 ± 0.07, DR4 orbit -1.05 mas, CCDs used by DR4 9
+   2017.170: observed -0.84 ± 0.04, DR4 orbit -1.05 mas, CCDs used by DR4 9
+   2018.511: observed +1.42 ± 0.08, DR4 orbit +1.29 mas, CCDs used by DR4 8
+   2018.511: observed +1.30 ± 0.05, DR4 orbit +1.30 mas, CCDs used by DR4 9
+   2018.719: observed +0.84 ± 0.11, DR4 orbit +0.64 mas, CCDs used by DR4 8
+   2020.050: observed -1.53 ± 0.05, DR4 orbit -1.44 mas, CCDs used by DR4 9

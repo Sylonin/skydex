@@ -1,0 +1,13 @@
+This directory is the data kit of HIP 16212 from the stellar project, with three changes:
+
+1. expected/hip16212.png and expected/hip16212.pdf are left out. The figure is in
+   findings/assets/hip-16212-septuple/figure.webp, converted from that PNG.
+2. scripts/fold_a.py is added. It imports load, fit and kepler from velocities_a.py, refits the
+   orbit of A near 3.18284 d and writes expected/fold_a.csv: every valid Gaia velocity of A and
+   the three ground velocities with their orbital phase (0 at maximum velocity, as in figure.py).
+   The measured values are copied unchanged. The plot on the Skydex page is drawn from this file.
+3. This note.
+
+All other files are byte for byte those of the kit. README.txt describes them.
+Run the scripts from any directory, for example from the repository root:
+    python3 findings/code/hip-16212-septuple/scripts/velocities_a.py
