@@ -1,13 +1,13 @@
 ---
 id: hip-16212-septuple
 name: HIP 16212 septuple candidate
-short_description: "A known visual quadruple 220 pc away may hold seven stars: Gaia DR4 data suggest A, C and D are each close pairs."
+short_description: "A visual quadruple 220 pc away may hold seven stars. A is double-lined; Gaia data suggest C and D are pairs."
 subtitle: Gaia DR4 · 220 pc · WDS 03289-1959 · inner periods 3.18284, 2.20227 and 549.5 days
 claim: >-
   Candidate system of seven stars. The visual quadruple WDS 03289-1959 (HIP 16212 and HIP 16216)
   is known. Gaia DR4 data suggest that three of its four stars, A, C and D, are each two stars too
-  close to see apart. The companion of D rests on Gaia astrometry alone. No catalogue lists more
-  than four stars here.
+  close to see apart. For A, public spectra show the lines of both stars. The companion of D rests
+  on Gaia astrometry alone. No catalogue lists more than four stars here.
 claim_type: archival candidate
 status: candidate
 kind: high-order-multiple-candidate
@@ -43,6 +43,9 @@ summary_rows:
 - label: A · HIP 16212 · G 10.03
   value: Velocity orbit 3.18284 ± 0.00004 d · K 73.1 ± 0.6 km/s
   dim: Our fit to 24 Gaia DR4 epoch velocities, chi-square 45.5 for 18 dof. No published orbit.
+- label: Ab · second star of A
+  value: Lines at -76 km/s (2019-01-28) and +125 km/s (2019-02-02) · K2 about 107 km/s
+  dim: Public MINERVA-Australis and TRES spectra, two dates. Mass ratio 0.68 to 0.70.
 - label: C · G 12.45 · 1.89″ from B
   value: Gaia DR4 SB1 orbit 2.20227 d · K 70.1 ± 2.7 km/s
   dim: Significance 25.8. The 22 velocities of B, the brighter neighbour, are flat (p = 0.22).
@@ -50,14 +53,14 @@ summary_rows:
   value: Gaia DR4 orbit 549.5 ± 3.1 d · e 0.90 ± 0.09
   dim: Significance 5.45, flag LARGE_GOF. Epoch astrometry shows it. Rests on Gaia alone.
 - label: B · G 11.70
-  value: Suspected acceleration · significance 8.3
-  dim: Not in the strict count. Would make eight.
+  value: DR4 acceleration read as a blend with C · 1.5 sigma without 12 transits
+  dim: Suspected companion of B withdrawn after review.
 - label: Layout
   value: A with D 2.29″, B with C 1.89″, pairs 25.7″ (5,700 au) apart
   dim: 220 pc. Hierarchy ratio 10.9.
 - label: Count
   value: Seven by the strict count (Aa, Ab, B, Ca, Cb, Da, Db)
-  dim: Eight with the suspected companion of B. Six without the companion of D.
+  dim: Seven by the catalogue-style count too, after review. Six without the companion of D.
 viewer_data:
   export_pill: Gaia DR4 epoch velocities of A · folded on 3.18284 d
   plot:
@@ -165,15 +168,19 @@ reproduce:
     Gaia DR4 epoch radial velocities and epoch astrometry of the four sources, and their rows of
     nss_two_body_orbit, nss_resolved_pair and all_source_rvs. Ground velocities of A: RAVE DR6
     (2004-01-10, 2005-10-12) and TRES (2019-02-02, from an ExoFOP note on TOI-387). Python 3 with
-    numpy, scipy, astropy and matplotlib.
+    numpy, scipy, astropy and matplotlib. The spectra of A (ExoFOP files 8804, 9576 and 9577) are
+    measured in the follow-up and in the project's review of it, not by these scripts.
 credit:
-  observed_by: ESA Gaia; RAVE; TRES (Tillinghast Reflector Echelle Spectrograph, via ExoFOP)
+  observed_by: >-
+    ESA Gaia; RAVE; TRES (Tillinghast Reflector Echelle Spectrograph, via ExoFOP);
+    MINERVA-Australis (KiwiSpec, via ExoFOP)
   measured_by: >-
     ESA Gaia DR4 (catalogue orbits of C and D, velocity period of A, acceleration of B); Zack Piper
-    (@Sylonin), with AI agents (Claude) (orbit fit of A, epoch-astrometry test of D, the count)
+    (@Sylonin), with AI agents (Claude) (orbit fit of A, epoch-astrometry test of D, the count; lines
+    of Ab and the blend of B with C in the Skydex follow-up and the project's review of it)
   found_by: Zack Piper (@Sylonin), with AI agents (Claude)
 data:
-  survey: Gaia DR4, RAVE DR6, TRES via ExoFOP
+  survey: Gaia DR4, RAVE DR6, TRES and MINERVA-Australis via ExoFOP
   release: Gaia DR4
   usage_rules: Public archives. Gaia data credit ESA/Gaia/DPAC.
 known_check:
@@ -202,6 +209,12 @@ fit. Three older velocities from the ground are drawn on the same fold. They wer
 fit. The figure shows the same velocities with the fitted curve, and the along-scan residuals of D
 with its Gaia DR4 orbit.
 
+A follow-up on this page found the lines of the second star of A in public spectra and read the
+acceleration of B as a blend with C:
+https://skydex.org/hip-16212-septuple#followup-sb2-a-and-astrometry-audit. A separate session
+reviewed it on 2026-12-13 with its own code and with tests fixed before its own measurements. It
+holds with corrections. This entry follows that review.
+
 Project page: https://stellar.sperg.net/finds/1-hip-16212
 
 ## Measured
@@ -215,7 +228,7 @@ Taken from Gaia DR4 tables:
   LARGE_GOF (goodness of fit 11.92). Its spurious_signal row shows no scan-angle signal (1.1 sigma).
 - A has no Gaia orbit. DR4 gives the period of its velocities, 3.182878 ± 0.0021 days.
 - B has an acceleration solution (JerkColour, significance 8.3, goodness of fit 13.5). Its
-  scan-angle signal is 3.0 sigma.
+  scan-angle signal is 3.0 sigma. The review reads it as a blend with C (below).
 - Parallax: 4.580 ± 0.031 mas for the pair A, D and 4.494 ± 0.009 mas for the pair B, C, 2.6 sigma
   apart.
 
@@ -236,13 +249,35 @@ Our measurements from the Gaia DR4 epoch data:
   mas. The rms about a five-parameter fit is 0.43 mas for D and 0.06, 0.08 and 0.16 mas for A, B
   and C (review fit with 89 transit means).
 
+From the review of the follow-up, with its own code, on public spectra and the Gaia DR4 epoch
+data:
+
+- A: in the TRES spectrum of 2019-02-02 the second star Ab is at +124.71 ± 0.42 km/s (8.6 sigma).
+  In the MINERVA-Australis (KiwiSpec) spectrum of 2019-01-28 it is at -76.43 ± 0.58 km/s (6.0
+  sigma). A second KiwiSpec spectrum, 21 minutes later, has it at -76.29 ± 0.68 km/s (4.8 sigma).
+  Each time Ab is on the other side of the centre-of-mass velocity from Aa.
+- A: with the Gaia phases, Ab gives K2 = 107.29 km/s (TRES) and 107.18 km/s (KiwiSpec). Aa gives
+  75.0 and 75.7 km/s, about 2 km/s more than the Gaia fit. The mass ratio from each spectrum is
+  0.699, 0.706 and 0.696.
+- B: its DR4 acceleration sits on 12 transits where C lies within 0.5 arcsec of B along the scan.
+  With them a_Dec is -0.0384 ± 0.0064 mas per year squared (6.0 sigma, 90 transits). Without them
+  it is -0.0128 ± 0.0085 (1.5 sigma, 78 transits). The opposite acceleration of C falls from 6.4
+  to 0.4 sigma. An acceleration of that size put into simulated data survives the cut at 3 sigma
+  or more in 93.5% of 1,000 trials.
+- D: refitted without the transits near each of the periastrons of 2017, 2018 and 2020, the orbit
+  is found again, at 547 to 550 days and e 0.87 to 0.89. With scan-angle harmonics k = 2 to 6 in
+  the model, the orbit keeps a chi-square gain of 63.7 (errors with a jitter of 0.38 mas).
+
 ## Inferred
 
-- Seven stars by the strict count: Aa, Ab, B, Ca, Cb, Da, Db. Eight if the suspected companion of
-  B is counted. Six without the companion of D.
-- The acceleration of B is 0.045 ± 0.006 mas per year squared, against 0.005 for 5 solar masses
-  at 420 au. So C cannot cause it, and it points to another companion of B. It stays out of the
-  strict count.
+- Seven stars by the strict count: Aa, Ab, B, Ca, Cb, Da, Db. The pipeline's catalogue-style
+  count added a suspected companion of B and gave eight. After review it gives seven too. Six
+  without the companion of D.
+- The DR4 acceleration of B is a blend with C, not a sign of a companion. The suspected companion
+  of B is withdrawn.
+- A: with the period of 3.18284 days from the Gaia velocities, a swing of 73 to 75 km/s for Aa and
+  107 km/s for Ab give a mass ratio of 0.68 to 0.70 and minimum masses of 1.15 to 1.18 and 0.79 to
+  0.83 solar masses. No paper gives this orbit.
 - The DR4 mass table gives the companion of D 0.13 to 1.13 solar masses.
 - The two pairs share parallax and motion. They differ in motion by 0.75 km/s. The escape speed
   at 5,700 au is 1.3 km/s for 5.4 solar masses. A bound orbit is likely but not shown.
@@ -255,42 +290,60 @@ Our measurements from the Gaia DR4 epoch data:
 Candidate. The project's vetting tests 8 to 16 all pass. Several passed only on readings chosen
 after the data were seen:
 
-- Test 10, companions with a period. For A it asks for a second, independent sign at the same
-  period: a published orbit, a Gaia velocity orbit or a photometric signal. None exists.
-  Velocities in phase over 15 years were counted as a pass, which the test did not name. For D the
-  test cannot fail an Orbital row, since DR4 publishes those from a significance of 5.
+- Test 10, companions with a period. When the case passed, the test asked for a second,
+  independent sign for A at the same period: a published orbit, a Gaia velocity orbit or a
+  photometric signal. None exists. Velocities in phase over 15 years were counted as a pass, which
+  the test did not name. For D the test cannot fail an Orbital row, since DR4 publishes those from
+  a significance of 5.
 - Test 16, the orbit search in the epoch astrometry of D, was written after the data were seen.
 - Test 8, members: which parallax counts for a star with several DR4 solutions was chosen after
-  the data. A against the acceleration solution of B differs by 3.5 sigma.
+  the data. A against the acceleration solution of B differs by 3.5 sigma. Without the 12
+  transits where C overlaps B, B has 4.504 ± 0.010 mas against 4.528 ± 0.013 for A in the
+  follow-up's fit, 1.5 sigma.
 - Test 11, suspected companions: 3.0 sigma was called a weak scan-angle signal after the data.
+  Its result predates the review.
 - The vetting was not blind. The first vetting gave five by the firm count, and a review found
   that this did not hold.
+- The tests of the follow-up were not fixed beforehand. The review fixed its own in commit
+  e64c6a9 of the project, after it had read the follow-up's numbers but before its own
+  measurements. Each of its tests on A, B and D failed once by the letter: one spectrum of A at
+  4.8 sigma, a correlation of the blended transits that 16% of random sets reach, and a
+  leave-one-out window of D with no signal to predict.
 
 What rests on a single measurement: the companion of D rests on Gaia astrometry alone. D is 3.6
 mag fainter than A and 2.29 arcsec from it. Light of A could disturb the positions of D, and a
-disturbance that repeats every 549 days is not ruled out. The orbit of A rests on Gaia
-velocities and three ground velocities. Nobody has measured the lines of its second star. The
-fit of A scatters 1.6 times more than the errors allow.
+disturbance that repeats every 549 days is not ruled out. The lines of Ab are measured at two
+dates only, 2019-01-28 and 2019-02-02, by our own sessions in public spectra that the observers
+did not publish as double-lined. By the review's test the date of 2019-01-28 rests on one
+spectrum at 6.0 sigma; the next, 21 minutes later, has 4.8. An ExoFOP note on the TRES spectrum
+saw no second set of lines. The period comes from Gaia. The fit of A scatters 1.6 times more than
+the errors allow.
 
 ## Left out
 
-- Spectral analyses made by a review session are not used. They were not verified.
+- The spectral analysis of a review of 2026-12-09 (a weak second set of lines, mass ratio 0.71)
+  is not used. The lines of Ab here are those of the review of 2026-12-13.
+- The follow-up's velocities of B and D and its speckle limits on B were not checked by the
+  review and are not used.
+- The follow-up's TESS results on B and C add no star and are not used.
 - The photometric period of A is rotation and is no sign of the orbit.
 - The planet candidate TOI-2690.01 (4.155 days) is on B or C. It is no star and is not counted.
 
 ## Open questions
 
-- Eight to ten high-resolution spectra of A over two cycles would give a double-lined orbit and
-  the masses.
+- Spectra of A over a whole cycle would give the eccentricity and the masses from the ground
+  alone. The second star no longer needs them to be seen.
 - Velocities of D through its next periastron, 2027-08-18 plus or minus 22 days by the DR4
   elements, or Gaia DR5, would test the companion of D.
-- Long-term velocities or high-resolution imaging of B would test its suspected companion.
 
 ## Reproduce
 
 The scripts and data are in findings/code/hip-16212-septuple/. They read only the CSV files in
 data/. Each script prints what expected/ holds. velocities_a.py and astrometry_d.py take about
 2 minutes each, figure.py about 20 seconds. Python 3 with numpy, scipy, astropy and matplotlib.
+The lines of Ab and the blend of B with C are measured by the follow-up's script
+(findings/followups/hip-16212-septuple/code/sb2-a-and-astrometry-audit/audit.py) and by the
+project's review, whose scripts are not in this folder.
 
 ```
 python3 findings/code/hip-16212-septuple/scripts/velocities_a.py
@@ -306,4 +359,7 @@ catalogue. No source counts more than four stars.
 
 ## Corrections
 
-None yet.
+- 2026-12-13: updated after the follow-up and its review in a separate session. A is
+  double-lined in public spectra of 2019-01-28 and 2019-02-02. The suspected companion of B is
+  withdrawn: its DR4 acceleration is a blend with C. Seven by both counts; the count of eight is
+  gone. D still rests on Gaia astrometry alone. Status stays candidate. Code and figure unchanged.
