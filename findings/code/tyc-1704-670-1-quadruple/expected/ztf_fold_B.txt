@@ -1,0 +1,7 @@
+tycB: 1382 rows, 2 light curves within 3.0 arcsec
+  597111100013464 zg: 1208 good of 1308 points, BTJD 1263 to 3970, median 14.627, scatter 0.059; in eclipse 28, fainter by +0.076 mag, 6.8 sigma, faint fraction 0.61 -> PASS
+     control, the same window at 17 other phases: z from -2.9 to +1.7
+     in-eclipse points (phase in hours, mag - median): -0.33:+0.088 -0.27:+0.329 -0.27:+0.160 -0.27:+0.114 -0.12:+0.125 -0.10:+0.036 -0.09:+0.045 -0.07:+0.072 -0.05:+0.035 -0.00:+0.063 +0.00:+0.083 +0.01:-0.031 +0.05:+0.173 +0.05:-0.065 +0.09:+0.086 +0.11:+0.004 +0.13:+0.028 +0.16:+0.015 +0.20:+0.158 +0.22:+0.080 +0.31:+0.052 +0.32:+0.015 +0.35:+0.070 +0.36:+0.099 +0.38:+0.082 +0.38:-0.008 +0.39:+0.144 +0.39:+0.080
+  1642103100015143 zg: 71 good of 74 points, BTJD 1301 to 3250, median 14.667, scatter 0.054; in eclipse 1, fainter by +0.030 mag, 0.6 sigma, faint fraction 0.00 -> no
+     control, the same window at 4 other phases: z from -0.4 to +2.2
+     in-eclipse points (phase in hours, mag - median): +0.25:+0.030

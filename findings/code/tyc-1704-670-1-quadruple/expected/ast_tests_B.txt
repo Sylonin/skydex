@@ -1,0 +1,10 @@
+2834424909211911424: 84 of 96 transits with 3 or more CCDs used, 2014.89 to 2020.04; median error of a transit mean 0.036 mas
+  five parameters: parallax 13.318 mas, motion (18.163, -41.005) mas/yr, rms 1.492 mas, chi2 146659 for 79
+  with a jitter of 1.540 mas (five parameters acceptable): chi2 78.6; acceleration 62.2 (7 parameters); jerk 46.3 (9); scan-angle harmonics 3 and 5 67.5 (9)
+  orbit search (747 periods, 20 to 2,500 d, 12 parameters): best 1073.6 d, chi2 0.5 for 72; gain over five parameters 78.1, over the jerk 45.7, over the harmonics 67.0
+  best periods (chi2): 1073.6 (0.5)  1156.0 (1.2)  1002.1 (3.0)  1252.2 (3.9)  1365.8 (6.2)  1502.1 (7.8)
+  refined with a jitter of 0.120 mas (orbit acceptable): P 1092.9 d (1088.6 to 1097.2 within 1 of the best chi2), e 0.30 (0.30 to 0.30), a0 2.916 mas (2.909 to 2.924), inclination 132 deg, parallax 12.975 mas
+  a0 over its error: 380.9
+  with that jitter: jerk chi2 6893.6 (rms 1.143 mas), orbit 51.7, gain 6841.9
+  rms after the orbit 0.099 mas; scan-angle harmonics fitted to the residuals gain 0.4 in chi2 for 4 parameters, amplitudes 0.016 and 0.008 mas
+  at the DR4 period 1095.3 d (within 3%): chi2 0.5 at 1073.6 d, +0.0 from the best

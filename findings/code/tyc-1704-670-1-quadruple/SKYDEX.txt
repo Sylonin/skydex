@@ -1,0 +1,56 @@
+TYC 1704-670-1: data and scripts of the stellar project, prepared for Skydex
+=========================================================================
+
+Stars (Gaia DR4 source_id):
+    A  2834425703780344704  TYC 1704-670-1, TIC 242347308
+    B  2834424909211911424  TIC 242347307, 10.1 arcsec from A
+
+data/
+    epoch_rvs_<id>.csv    Gaia DR4 epoch radial velocities, one row per transit, every column.
+                          els_probability holds its list of values separated by spaces.
+    epoch_ast_<id>.csv    Gaia DR4 epoch astrometry, one row per CCD (ten per transit), every
+                          column. transit_number and ccd_index are added in front. Columns with
+                          one value per transit are repeated on each row.
+    epoch_phot_<id>.csv   Gaia DR4 epoch photometry, one row per transit, every column. The two
+                          per-CCD flag lists are written with their values separated by spaces.
+    ztf_tycB.csv          ZTF light curves within 3 arcsec of B, as returned by the IRSA light
+                          curve service (cache of ztf_fold.py, fetched on 2026-12-10).
+    tab-nss_two_body_orbit.csv, tab-all_source_rvs.csv
+                          The rows of these Gaia DR4 tables for A and B, unchanged.
+    The epoch CSV files were written from the project's Parquet copies of the Gaia archive
+    files. Floats are written in full (shortest exact form of the stored value), empty cell =
+    no value, booleans true/false.
+
+scripts/
+    fold_b.py      New. Folds the valid velocities of B on twice the TESS dip period,
+                   1.1612744895333205 d, with phase 0 at the TESS eclipse at BTJD
+                   2825.641623196489. Writes expected/fold_b.csv, the points of the plot.
+    rv_alias.py    The project's test 2 (tools/tess/full/leads/rv_alias.py).
+    rv_lib.py      The orbit functions of tools/tess/pilot/lead1/rv_tests.py, unchanged.
+    ast_tests.py   The project's test 3 (tools/tess/full/leads/ast_tests.py).
+    ast_lib.py     kepler and campbell of tools/tess/pilot/lead1/ast_tests.py, unchanged; its
+                   loader reads the CSV instead of the Parquet file and returns the same arrays.
+    ztf_fold.py    The project's ground test (tools/tess/full/leads/ztf_fold.py). It reads
+                   data/ztf_tycB.csv and fetches from IRSA only if that file is missing.
+    Changes to the project's scripts: input paths, CSV in place of Parquet, and the period
+    grids are no longer saved as .npy files. Nothing in the computation is changed.
+
+expected/
+    fold_b.csv         Output of fold_b.py.
+    rv_alias_B.txt     Output of rv_alias.py as the project recorded it on 2026-12-10. That run
+                       stopped with an error before it compared 1,095 d (traceback removed).
+                       The script here has the later fix and prints one more block. A rerun on
+                       these CSV files was stopped after 61 minutes; its first two lines equal
+                       those of the recorded output.
+    ast_tests_B.txt    Output of ast_tests.py for B. ast_tests_A.txt: the same for A.
+    ztf_fold_B.txt     Output of ztf_fold.py.
+    gaia_fold_tyc.txt  Output of the project's Gaia photometry fold (fold.py of its TESS
+                       pipeline). That script is not included; the epoch photometry it read is
+                       in data/.
+    The outputs of ast_tests.py and ztf_fold.py equal those the project recorded on 2026-12-10.
+    ast_tests.py now prints one more line ("with that jitter: ..."), added to the project's
+    script after that run.
+
+Times: obs_time_rv is BJD(TCB) - 2455197.5 as in DR4. BTJD = obs_time_rv - 1802.5.
+Run any script from any directory, for example from the repository root:
+    python3 findings/code/tyc-1704-670-1-quadruple/scripts/fold_b.py
