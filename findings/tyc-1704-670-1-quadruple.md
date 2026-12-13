@@ -2,12 +2,12 @@
 id: tyc-1704-670-1-quadruple
 name: TYC 1704-670-1 quadruple candidate
 short_description: "A wide pair 76 pc away may hold four stars: the fainter star is a 2.3225-day eclipsing pair with a 1,095-day companion."
-subtitle: Gaia DR4 · TESS · ZTF · 76.2 pc · 10.1″ apart · inner periods 2.32254 and 1,095.3 days
+subtitle: Gaia DR4 · TESS · ZTF · 76.2 pc · 10.1″ apart · inner periods 2.32255 and 1,095.3 days
 claim: >-
   Candidate system of four stars. TYC 1704-670-1 (A) has a fainter companion B 10.1 arcsec away.
   Gaia DR4 already lists a body on a 1,095.3 day orbit around B. TESS shows that B dims every
   1.16127 days, with odd and even eclipses of different depth, so B is itself a pair with a
-  period of 2.32254 days. The Gaia velocities of B follow that period. No spectrum or image
+  period of 2.32255 days. The Gaia velocities of B follow that period. No spectrum or image
   confirms it.
 claim_type: archival candidate
 status: candidate
@@ -37,7 +37,7 @@ identifiers:
 - Gaia DR4 2834424909211911424
 summary_rows:
 - label: B · G 12.91 · 10.1″ from A
-  value: Eclipses every 1.16127 d · odd and even unequal, so 2.32254 d
+  value: Eclipses every 1.16127 d · odd and even unequal, so 2.32255 d
   dim: TESS-SPOC light curve. Also seen in the Gaia photometry of B (z = 6.86) and its ZTF g light curve (6.8 sigma).
 - label: Velocities of B
   value: Best of 99,997 periods 2.32251 d · K 60.5 ± 1.1 km/s
@@ -204,7 +204,7 @@ Taken from Gaia DR4 tables:
 Our measurements:
 
 - TESS: the TESS-SPOC light curve of TIC 242347308 has dips every 1.16127 days. Odd and even dips
-  differ in depth, so the orbit is 2.32254 days.
+  differ in depth, so the orbit is 2.32255 days.
 - Gaia photometry, folded on the dip period: 5 of 92 transits of B fall in eclipse, 0.0761 mag
   faint, z = 6.86. For A it is 5 of 96, 0.0008 mag, z = 0.32.
 - ZTF g light curve of B: 1,208 good points from 2018 to 2025, 28 in eclipse, 0.076 mag faint,
