@@ -1,0 +1,7 @@
+sector error factors: 14 1.02, 26 1.11, 40 1.00, 52 1.11, 53 1.27, 54 1.08, 74 1.13, 79 1.00, 80 1.28
+shape-free fit of 418 eclipse times, chi2 390.5 (errors by jackknife over sectors):
+  P 244.59 +- 0.55 d, e 0.406 +- 0.048, omega of the pair 166.1 +- 9.1 deg
+  tp BTJD 923.3 (fit 923.3) +- 5.5, amplitude 61.1 +- 4.1 s
+  Gaia a sin i / c 56.57 s; amplitude ratio 1.080 +- 0.073
+  leave one sector out e: [0.396, 0.406, 0.368, 0.404, 0.407, 0.421, 0.434, 0.403, 0.408]
+  leave one sector out P: [244.99, 244.54, 245.12, 244.59, 244.58, 244.62, 244.69, 244.6, 244.65]

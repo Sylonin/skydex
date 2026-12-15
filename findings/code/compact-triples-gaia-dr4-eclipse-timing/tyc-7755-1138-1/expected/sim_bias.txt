@@ -1,0 +1,4 @@
+s_true -2.03: fitted / true  median 1.000, mean 0.954, 16 to 84 percent 0.653 to 1.261
+   half width of the 16 to 84 percent range: 0.30 of s, that is 0.62 at |s| 2.03 and 0.66 at |s| 2.17
+s_true +1.00: fitted / true  median 1.001, mean 0.954, 16 to 84 percent 0.649 to 1.252
+   half width of the 16 to 84 percent range: 0.30 of s, that is 0.61 at |s| 2.03 and 0.65 at |s| 2.17

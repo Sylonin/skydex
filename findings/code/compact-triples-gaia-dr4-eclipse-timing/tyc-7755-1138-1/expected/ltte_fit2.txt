@@ -1,0 +1,34 @@
+== Gaia period (283.451 d)
+  all sectors            s -2.166 +- 0.146  fall   2603.4  fall/scale^2    219.0  F p 3.98e-08  chi2 118.9 (10 dof)
+  without 63 and 64      s -1.974 +- 0.909  fall     83.7  fall/scale^2      4.7  F p 7.29e-02  chi2 106.4 (6 dof)
+  without 10             s -2.299 +- 0.168  fall   2076.2  fall/scale^2    188.0  F p 7.72e-07  chi2 88.4 (8 dof)
+  without 37             s -2.145 +- 0.164  fall   2442.3  fall/scale^2    172.0  F p 1.09e-06  chi2 113.6 (8 dof)
+  without 63             s -2.138 +- 0.168  fall   2294.2  fall/scale^2    162.2  F p 1.36e-06  chi2 113.1 (8 dof)
+  without 64             s -2.271 +- 0.311  fall    742.6  fall/scale^2     53.4  F p 8.31e-05  chi2 111.2 (8 dof)
+  without 90             s -2.009 +- 0.092  fall   1930.3  fall/scale^2    472.1  F p 2.12e-08  chi2 32.7 (8 dof)
+  without 101            s -2.225 +- 0.104  fall   2674.6  fall/scale^2    459.9  F p 2.35e-08  chi2 46.5 (8 dof)
+  without 111            s -2.172 +- 0.163  fall   2574.8  fall/scale^2    177.3  F p 9.67e-07  chi2 116.2 (8 dof)
+  jackknife sd of s 0.220
+  over a cubic in cycle  s -2.479 +- 0.173  fall   1552.2  fall/scale^2    205.9  F p 5.43e-07  chi2 60.3 (8 dof)
+  phase control: 0 of 2000 shifted orbits fall as much; best fall of 100 shifts 1965.6
+  primary minus secondary: k +0.252 +- 0.086 (half k +0.126), chi2 3.89 (4 dof)
+  dynamical delay: amplitude 36.4 s, peak 22.0 s
+  with it fixed          s -2.405 +- 0.191  fall   3210.5  fall/scale^2    159.3  F p 1.82e-07  chi2 201.6 (10 dof)
+  with it free           s -1.597 +- 0.156  fall    440.7  fall/scale^2    105.3  F p 2.88e-06  chi2 37.7 (9 dof)
+== period 282.6 d (282.600 d)
+  all sectors            s -1.899 +- 0.048  fall   2704.7  fall/scale^2   1533.5  F p 2.82e-12  chi2 17.6 (10 dof)
+  without 63 and 64      s -2.195 +- 0.191  fall    181.8  fall/scale^2    131.6  F p 2.63e-05  chi2 8.3 (6 dof)
+  without 10             s -1.883 +- 0.043  fall   2155.5  fall/scale^2   1903.0  F p 8.41e-11  chi2 9.1 (8 dof)
+  without 37             s -1.917 +- 0.052  fall   2540.9  fall/scale^2   1364.2  F p 3.17e-10  chi2 14.9 (8 dof)
+  without 63             s -1.911 +- 0.056  fall   2391.2  fall/scale^2   1183.1  F p 5.58e-10  chi2 16.2 (8 dof)
+  without 64             s -1.895 +- 0.086  fall    840.0  fall/scale^2    488.0  F p 1.86e-08  chi2 13.8 (8 dof)
+  without 90             s -1.879 +- 0.062  fall   1946.3  fall/scale^2    929.4  F p 1.46e-09  chi2 16.8 (8 dof)
+  without 101            s -1.900 +- 0.051  fall   2705.8  fall/scale^2   1406.1  F p 2.81e-10  chi2 15.4 (8 dof)
+  without 111            s -1.897 +- 0.051  fall   2675.5  fall/scale^2   1388.0  F p 2.96e-10  chi2 15.4 (8 dof)
+  jackknife sd of s 0.031
+  over a cubic in cycle  s -1.885 +- 0.067  fall   1596.2  fall/scale^2    782.8  F p 2.87e-09  chi2 16.3 (8 dof)
+  phase control: 0 of 2000 shifted orbits fall as much; best fall of 100 shifts 1837.0
+  primary minus secondary: k +0.190 +- 0.090 (half k +0.095), chi2 5.87 (4 dof)
+  dynamical delay: amplitude 36.5 s, peak 22.1 s
+  with it fixed          s -2.137 +- 0.056  fall   3425.8  fall/scale^2   1434.6  F p 3.92e-12  chi2 23.9 (10 dof)
+  with it free           s -1.949 +- 0.112  fall    573.9  fall/scale^2    300.9  F p 3.17e-08  chi2 17.2 (9 dof)

@@ -1,0 +1,21 @@
+18 epochs, BTJD 308.7 to 1795.5; components swapped at 17
+A_dr4_s1: k -0.902 +- 0.351 formal, +- 0.493 bootstrap; chi2 31.3 vs 37.9 without (gain 6.6); jitter 2.73, 7.36 km/s; K 134.2, 155.4 km/s; gamma -15.2, -19.7; v_out half range 4.83 km/s
+B_timing_free: k +1.315 +- 0.295 formal, +- 0.476 bootstrap; chi2 32.4 vs 52.3 without (gain 19.9); jitter 0.83, 7.44 km/s; K 134.6, 154.8 km/s; gamma -15.8, -20.3; v_out half range 5.42 km/s
+  BTJD   308.7  phi 0.258  v_cm  -2.17 +- 3.84   DR4  -4.25   timing  +3.38
+  BTJD   340.0  phi 0.779  v_cm  +5.25 +- 2.82   DR4  -3.30   timing  +3.58
+  BTJD   558.1  phi 0.331  v_cm  +4.10 +- 3.75   DR4  -4.22   timing  +3.46
+  BTJD   620.5  phi 0.201  v_cm  +4.26 +- 3.54   DR4  -0.47   timing  +2.43
+  BTJD   657.8  phi 0.741  v_cm  -5.99 +- 2.93   DR4  +4.10   timing  -3.08
+  BTJD   717.5  phi 0.796  v_cm  -4.20 +- 2.97   DR4  +2.66   timing  -2.30
+  BTJD   756.2  phi 0.790  v_cm  +6.93 +- 3.19   DR4  -2.52   timing  +1.74
+  BTJD   818.2  phi 0.249  v_cm  +4.32 +- 3.34   DR4  -3.89   timing  +3.61
+  BTJD   851.5  phi 0.704  v_cm  +1.14 +- 2.79   DR4  -1.90   timing  +3.11
+  BTJD   851.6  phi 0.778  v_cm +10.39 +- 3.12   DR4  -1.89   timing  +3.11
+  BTJD  1162.3  phi 0.629  v_cm  -9.13 +- 3.00   DR4  +5.41   timing  -7.22
+  BTJD  1230.1  phi 0.872  v_cm  -5.66 +- 3.43   DR4  -0.54   timing  +0.58
+  BTJD  1312.8  phi 0.132  v_cm  +2.32 +- 2.89   DR4  -3.78   timing  +3.61
+  BTJD  1353.5  phi 0.109  v_cm  +8.07 +- 3.44   DR4  -0.92   timing  +2.48
+  BTJD  1377.5  phi 0.266  v_cm  +4.34 +- 2.66   DR4  +1.88   timing  -0.09
+  BTJD  1512.4  phi 0.114  v_cm  +3.13 +- 3.59   DR4  -3.77   timing  +2.84
+  BTJD  1728.2  phi 0.363  v_cm  +0.59 +- 3.30   DR4  -1.38   timing  +1.31
+  BTJD  1795.5  phi 0.123  v_cm  +4.29 +- 2.19   DR4  -4.06   timing  +3.60

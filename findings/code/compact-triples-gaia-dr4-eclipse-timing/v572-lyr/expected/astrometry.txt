@@ -1,0 +1,4 @@
+84 transit means from 94 transits; flagged multi-peak 0, blended 0
+jitter 0.0000 mas; chi2 five parameters 1546.5, with jerk 1527.4, orbit at the DR4 P, e, tp 71.2; gain of the orbit over the jerk 1456.2
+orbit at the DR4 P, e, tp: a0 0.2848 mas, i 78.39, omega 16.04, Omega 55.00 (DR4 0.2802, 77.38, 19.06, 55.06)
+orbit with P, e, tp free: P 245.115 +- 0.550, e 0.195 +- 0.049, tp -0.049 +- 13.181, a0 0.286 +- 0.008, inc 78.537 +- 1.707, om 12.904 +- 19.683, Om 55.073 +- 1.674; chi2 69.7

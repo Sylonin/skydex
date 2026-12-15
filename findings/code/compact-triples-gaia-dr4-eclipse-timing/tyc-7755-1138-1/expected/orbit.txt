@@ -1,0 +1,2 @@
+K of the light centre for s = 1: 9.602 km/s; light time amplitude 122.28 s
+finite difference minus formula (km/s): [ 0.  0.  0. -0.  0.  0. -0.]

@@ -1,0 +1,7 @@
+A. Sectors as the unit
+  TESS: s -1.500; jackknife over 7 sectors 0.300; s / error 5.0
+  TESS: sector bootstrap (1985 usable) median -1.520, 95% -1.967 to -0.857; fraction with |s| < 0.4: 0.0010, with s > 0: 0.0000
+  TESS + ZTF (ZTF by year): sector bootstrap (1956 usable) median -1.499, 95% -1.903 to -0.903; fraction with |s| < 0.4: 0.0015, with s > 0: 0.0000
+B. Bias of s with the DR4 elements fixed (true orbit drawn within the DR4 errors)
+  true s 1.0: fitted median 0.909, mean 0.869, 16-84% 0.624 to 1.121
+  true s 1.5: fitted median 1.366, mean 1.280, 16-84% 0.930 to 1.635

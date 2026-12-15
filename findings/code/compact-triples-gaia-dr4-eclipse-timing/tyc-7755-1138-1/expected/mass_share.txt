@@ -1,0 +1,6 @@
+k +2.830 +- 0.165 (bootstrap)
+Gaia period 283.451 d: s -2.166, k / s -1.307, mass share f = 1 / (1 + |k / s|) = 0.434
+period 282.6 d: s -1.899, k / s -1.490, mass share f = 1 / (1 + |k / s|) = 0.402
+Gaia nss_masses: m1 1.203, m2 1.586, m1 / (m1 + m2) = 0.431
+  Gaia period: f 16 to 84 percent 0.412 to 0.455
+  period 282.6 d: f 16 to 84 percent 0.387 to 0.417

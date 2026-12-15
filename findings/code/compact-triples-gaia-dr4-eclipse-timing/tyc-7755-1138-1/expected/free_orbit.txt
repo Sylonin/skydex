@@ -1,0 +1,8 @@
+free outer orbit on the 14 sector means (6 dof), grid edge e = 0.70:
+  best P 285.5 d, e 0.70, omega 181.8 deg, amp 451.1 s (|s| 3.69), chi2 13.88, scale 1.52
+  within chi2_min + scale^2 (4047 grid points):
+    P 277.3 to 286.1 d
+    e 0.08 to 0.70
+    omega 44 to 198 deg
+    |s| 1.41 to 3.80
+  Gaia orbit: P 283.5 d, e 0.201, omega 329.2 deg, light time for s = 1 122.28 s

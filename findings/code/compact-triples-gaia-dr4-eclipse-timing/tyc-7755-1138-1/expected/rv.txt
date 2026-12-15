@@ -1,0 +1,13 @@
+24 valid epochs over 1857 d
+const      coef [-47.099]  chi2 2202.9 (23 dof)  rms 15.922  jitter 16.169  coef with jitter [-47.641]
+k          coef [-43.764, 2.83]  chi2 132.2 (22 dof)  rms 4.091  jitter 3.807  coef with jitter [-43.548, 2.777]
+k_inner    coef [-43.531, 2.853, 1.882, 3.452]  chi2 84.7 (20 dof)  rms 3.485  jitter 3.230  coef with jitter [-43.37, 2.836, 1.439, 3.459]
+inner_only coef [-46.756, -0.698, 4.618]  chi2 2140.6 (21 dof)  rms 16.114  jitter 16.879  coef with jitter [-47.695, -1.533, 0.008]
+k +2.830, bootstrap sd 0.165, 95 percent 2.53 to 3.19
+k with a sine at the eclipse period +2.853, bootstrap sd 0.165
+inner sine amplitude 3.93 km/s (95 percent of bootstraps below 6.51)
+SB1 row as published (P 281.80 d, e 0.119, K 25.60 km/s): chi2 117.6, rms 4.04 km/s
+free Keplerian, period scan 20 to 2,000 d: best P 281.6 d, e 0.122, omega 333.9 deg, K 25.00 km/s, gamma -43.87 km/s, chi2 116.2
+  best period outside 240 to 330 d: 136.8 d, chi2 597.2
+  chi2 + 1 range near 283 d: 281.0 to 282.1 d
+  omega of the light-centre orbit 329.2 deg, of the SB1 row 324.9 deg

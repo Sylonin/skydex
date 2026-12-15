@@ -1,0 +1,12 @@
+EEM table: 72 dwarfs with mass and M_G, 0.075 to 5.40 solar masses
+Gaia DR4 primary depth 0.595 mag = flux loss 0.422; brighter star 0.522 of the pair's light; third light at most 0.193
+|s| 1.50 (TESS fit, DR4 elements fixed): pair's orbit 0.1634 au
+  pair 0.8: f 0.230, m_C 0.239; light share 0.077 or 0.384; main sequence 0.115 (M_G pair star 9.67, third 11.13); dynamical delay 3.05 s
+  pair 0.9: f 0.222, m_C 0.257; light share 0.074 or 0.370; main sequence 0.087 (M_G pair star 9.19, third 10.98); dynamical delay 2.94 s
+  pair 1.0: f 0.215, m_C 0.274; light share 0.072 or 0.359; main sequence 0.072 (M_G pair star 8.82, third 10.84); dynamical delay 2.85 s
+  pair 1.1: f 0.209, m_C 0.291; light share 0.070 or 0.348; main sequence 0.054 (M_G pair star 8.35, third 10.70); dynamical delay 2.77 s
+|s| 1.65 (free orbit): pair's orbit 0.1798 au
+  pair 0.8: f 0.251, m_C 0.268; light share 0.099 or 0.403; main sequence 0.140 (M_G pair star 9.67, third 10.89); dynamical delay 3.32 s
+  pair 0.9: f 0.242, m_C 0.288; light share 0.095 or 0.389; main sequence 0.108 (M_G pair star 9.19, third 10.72); dynamical delay 3.21 s
+  pair 1.0: f 0.235, m_C 0.307; light share 0.092 or 0.377; main sequence 0.091 (M_G pair star 8.82, third 10.57); dynamical delay 3.11 s
+  pair 1.1: f 0.228, m_C 0.325; light share 0.090 or 0.366; main sequence 0.069 (M_G pair star 8.35, third 10.42); dynamical delay 3.02 s

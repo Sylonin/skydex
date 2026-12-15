@@ -1,0 +1,7 @@
+nss_masses: m1 1.203, m2 1.586 solar masses, flux ratio 0.564
+Orbital row: a0 0.6274 mas, parallax 2.4861 mas, P 283.443 d
+pair is m2 (the single star C is m1): |s| median 2.029, 16 to 84 percent 1.870 to 2.196
+pair is m1: |s| median 2.682, 16 to 84 percent 2.427 to 2.941
+pair is m2: light share of C b 0.639, mass share f 0.430
+  a_rel 1.189 au, a_pair 0.512 au, light centre a0 / parallax 0.2524 au
+  signed s -2.029 (b above f, so s is negative), expected gamma 3.06

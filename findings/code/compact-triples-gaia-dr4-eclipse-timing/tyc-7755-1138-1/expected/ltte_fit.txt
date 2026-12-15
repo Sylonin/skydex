@@ -1,0 +1,27 @@
+sector means (t BTJD, O-C and error in s):
+   10 p  t  1583.42  oc  -231.48  err  9.39  n 17
+   10 s  t  1583.35  oc  -265.89  err 13.20  n 18
+   37 p  t  2319.83  oc  -193.14  err 10.30  n 19
+   37 s  t  2319.80  oc  -185.40  err  7.04  n 18
+   63 p  t  3027.45  oc   -63.99  err  7.19  n 20
+   63 s  t  3026.78  oc   -47.52  err  9.93  n 19
+   64 p  t  3054.32  oc    45.36  err  7.97  n 20
+   64 s  t  3054.32  oc    74.42  err  7.37  n 21
+   90 p  t  3761.03  oc  -261.21  err  5.10  n 21
+   90 s  t  3761.02  oc  -251.38  err  5.87  n 20
+  101 p  t  4113.24  oc  -185.73  err  6.36  n 19
+  101 s  t  4112.87  oc  -183.34  err  7.60  n 19
+  111 p  t  4374.29  oc  -230.90  err 15.90  n  5
+  111 s  t  4374.29  oc  -247.43  err 12.79  n  6
+
+at the Gaia period 283.451 d (OrbitalAlternative row):
+  s -2.1658 formal error 0.0424, error scaled by 3.448: 0.1464
+  chi2 line 2722.3, chi2 light time 118.9 (10 dof), fall 2603.4, fall / scale^2 219.0
+  F-test of the fall: F 219.0, p 3.98e-08
+  residuals (s): 10p +36.2 10s -3.3 37p -11.9 37s -9.8 63p +5.7 63s +20.1 64p -16.6 64s +7.1 90p -27.6 90s -23.2 101p +32.9 101s +31.0 111p +24.8 111s +2.9
+step 63 to 64 over 27.21 d: observed 115.6 s, light time at fitted s 131.9 s (-60.9 s for s = 1)
+
+period scan 150 to 600 d in 0.1 d (e, omega, periastron time as Gaia):
+  largest fall 2704.7 at P 282.6 d, s -1.8992
+  best chi2 near 283 d: 17.64 at P 282.6 d; chi2 + 1 range 282.6 to 282.7 d
+  fall at the Gaia period 2589.3

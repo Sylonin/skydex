@@ -1,0 +1,14 @@
+TESS chunk times, Gaia DR4 orbit fixed
+TESS: N 10, scale TESS 2.40; fall 99.0 (line 108.0, light time 9.0); s -1.500 +- 0.151 (jackknife 0.274); expected fall at |s| 1 44.0, at 0.4 7.0; phase control 0 of 2,000
+Residuals of the TESS light-time fit (s): 15.0 +15.8, 16.0 +25.9, 55.0 -13.1, 55.1 -0.8, 56.0 -5.1, 56.1 -16.8, 76.0 -7.2, 76.1 +1.5, 82.0 +6.2, 83.0 +5.8; rms 12.3, median error 5.4
+
+TESS and ZTF together
+TESS + ZTF: N 23, scale TESS 2.40, ZTF 1.43; fall 112.8 (line 133.8, light time 21.0); s -1.483 +- 0.140 (jackknife 0.232); expected fall at |s| 1 51.3, at 0.4 8.2; phase control 0 of 2,000
+ZTF alone: N 13, scale ZTF 1.40; fall 15.0 (line 27.0, light time 12.0); s -1.401 +- 0.362 (jackknife 0.371); expected fall at |s| 1 7.6, at 0.4 1.2; phase control 0 of 2,000
+
+Period scan, TESS + ZTF and TESS alone (Gaia e, omega; periastron free; P 0.5 to 2 x)
+  TESS + ZTF: best fall 122.4 at 211.3 d (ratio 0.986); best away from it (beyond 15%) 103.7 at 116.0 d
+  TESS: best fall 106.5 at 211.3 d (ratio 0.986); best away from it (beyond 15%) 96.0 at 116.0 d
+
+Free light-time orbit on TESS + ZTF (offsets, slope, P, e, omega, periastron, amplitude)
+  P 211.4 +- 1.4 d, e 0.44 +- 0.23, omega 234 deg (Gaia 54 or +180), periastron BTJD 956 (mod P; Gaia 932), amplitude a sin i / c 89.8 +- 15.8 s (Gaia at s 1: 54.3); chi2 10.8 for 15 dof

@@ -1,0 +1,6 @@
+ZTF points within 0.15 in phase of a minimum: 1693, kept 1690; zg 522 (K 20), zi 82 (K 8), zr 1086 (K 20)
+all ZTF points: s -1.276 +- 0.223 (formal), fall 28.8, N 1690
+block bootstrap over 87 windows of P_out/8 (300): s sd 0.262, median -1.295, fraction with s >= 0 0.000
+  2018 to 2020: N 1230, 33 windows, s -1.204 +- 0.263 (formal), block bootstrap 0.334, fall 19.5
+  2021 to 2025: N 460, 55 windows, s -1.376 +- 0.488 (formal), block bootstrap 0.516, fall 10.9
+phase control, 300 shifted periastron times: 0 as large; median fall 2.3, 99th percentile 9.5

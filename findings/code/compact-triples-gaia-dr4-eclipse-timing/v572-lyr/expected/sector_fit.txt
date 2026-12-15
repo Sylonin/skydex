@@ -1,0 +1,5 @@
+18 sector times (P and S apart), error scale 1.68: chi2 line 2439.5, fit 14.0, fall 2425.5
+s -0.923 +- 0.086 (jackknife over sectors)
+leave one sector out: 14 fall 2617 s -0.930, 26 fall 2064 s -0.925, 40 fall 2672 s -0.925, 52 fall 2083 s -0.931, 53 fall 2469 s -0.922, 54 fall 2551 s -0.930, 74 fall 1612 s -0.830, 79 fall 1189 s -0.930, 80 fall 2158 s -0.919
+smallest fall with one sector left out: 1189 (sector 79)
+phase control: 0.00% of 2,000 as large; largest control fall 18.2

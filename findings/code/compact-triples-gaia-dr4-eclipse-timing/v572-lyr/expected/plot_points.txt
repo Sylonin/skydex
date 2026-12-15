@@ -1,0 +1,1 @@
+s -0.923; wrote 9 points to expected/plot_points.csv and 902 model rows to expected/plot_model.csv

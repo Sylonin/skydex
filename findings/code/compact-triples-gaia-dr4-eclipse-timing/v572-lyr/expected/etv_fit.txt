@@ -1,0 +1,5 @@
+Gaia DR4 outer orbit: P 245.751 d, e 0.1757, a sin i / c 56.57 s
+1. 418 eclipses, error scale 1.37: chi2 straight 11310.1, light time 414.0, fall 10896.1
+   s -0.923 +- 0.064 (jackknife over sectors); formal error 0.009 (scaled covariance)
+   leave one sector out: 14 -0.939, 26 -0.922, 40 -0.924, 52 -0.936, 53 -0.923, 54 -0.932, 74 -0.859, 79 -0.932, 80 -0.920
+2. attenuation: true s 1 gives fitted s 0.818 mean, 0.912 median, 16-84% 0.611 to 1.004; share at or below 0.923: 0.528
